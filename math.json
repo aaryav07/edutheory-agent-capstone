@@ -1,0 +1,17 @@
+{
+  "Subject": "Math",
+  "topics": [
+    {
+      "Title": "Calculus",
+      "Theory": "Differentiation, integration, and applications in real life."
+    },
+    {
+      "Title": "Probability",
+      "Theory": "Basic probability, combinatorics, and random variables."
+    },
+    {
+      "Title": "Algebra",
+      "Theory": "Equations, inequalities, matrices, and determinants."
+    }
+  ]
+}

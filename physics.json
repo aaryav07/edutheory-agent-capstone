@@ -1,0 +1,17 @@
+{
+  "Subject": "Physics",
+  "topics": [
+    {
+      "Title": "Mechanics",
+      "Theory": "Study of motion, forces, energy, work, and power."
+    },
+    {
+      "Title": "Electrodynamics",
+      "Theory": "Electricity, magnetism, circuits, and electromagnetic waves."
+    },
+    {
+      "Title": "Optics",
+      "Theory": "Behavior of light, reflection, refraction, lenses, and mirrors."
+    }
+  ]
+}

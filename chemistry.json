@@ -1,0 +1,17 @@
+{
+  "Subject": "Chemistry",
+  "topics": [
+    {
+      "Title": "Atomic Structure",
+      "Theory": "Study of atoms, electrons, protons, and neutrons."
+    },
+    {
+      "Title": "Chemical Bonding",
+      "Theory": "Ionic, covalent, and metallic bonds and their properties."
+    },
+    {
+      "Title": "Thermodynamics",
+      "Theory": "Energy changes in chemical reactions and laws of thermodynamics."
+    }
+  ]
+}
